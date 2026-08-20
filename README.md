@@ -17,7 +17,9 @@ to win.
 
 - `seum/` — the Archipelago world (also packaged as `seum.apworld`)
 - `seum-client/` — the BepInEx client mod source (C#)
-- `release/` — packaged releases: `seum.apworld` + client DLL bundles
+- `release/` — packaged releases: `seum.apworld` + `seum-archipelago-client.zip`
+  (GitHub releases attach both; the client DLLs under `release/client/` are the
+  prebuilt binaries, since building them needs the game's own DLLs)
 
 ## Installation
 
