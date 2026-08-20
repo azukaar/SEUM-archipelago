@@ -1,0 +1,5 @@
+is_global = true
+build_property.RootNamespace = SeumArchipelago
+build_property.ProjectDir = /home/yann/Desktop/SEUM Archipelago/seum-client/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 

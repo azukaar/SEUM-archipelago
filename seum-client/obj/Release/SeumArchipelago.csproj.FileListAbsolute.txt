@@ -1,0 +1,13 @@
+/home/yann/Desktop/SEUM Archipelago/seum-client/obj/Release/SeumArchipelago.csproj.AssemblyReference.cache
+/home/yann/Desktop/SEUM Archipelago/seum-client/obj/Release/SeumArchipelago.GeneratedMSBuildEditorConfig.editorconfig
+/home/yann/Desktop/SEUM Archipelago/seum-client/obj/Release/SeumArchipelago.AssemblyInfoInputs.cache
+/home/yann/Desktop/SEUM Archipelago/seum-client/obj/Release/SeumArchipelago.AssemblyInfo.cs
+/home/yann/Desktop/SEUM Archipelago/seum-client/obj/Release/SeumArchipelago.csproj.CoreCompileInputs.cache
+/home/yann/Desktop/SEUM Archipelago/seum-client/bin/Release/SeumArchipelago.deps.json
+/home/yann/Desktop/SEUM Archipelago/seum-client/bin/Release/SeumArchipelago.dll
+/home/yann/Desktop/SEUM Archipelago/seum-client/bin/Release/SeumArchipelago.pdb
+/home/yann/Desktop/SEUM Archipelago/seum-client/obj/Release/SeumArchipelago.dll
+/home/yann/Desktop/SEUM Archipelago/seum-client/obj/Release/SeumArchipelago.pdb
+/home/yann/Desktop/SEUM Archipelago/seum-client/bin/Release/Archipelago.MultiClient.Net.dll
+/home/yann/Desktop/SEUM Archipelago/seum-client/bin/Release/Newtonsoft.Json.dll
+/home/yann/Desktop/SEUM Archipelago/seum-client/obj/Release/SeumArch.32F41755.Up2Date
